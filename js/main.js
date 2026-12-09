@@ -1,12 +1,9 @@
-// Courtwork VR — page behaviour: smooth scroll, reveals, nav, static court backdrop.
+// Courtwork VR — page behaviour: smooth scroll, nav state, reveals.
 
-import { initCourt } from './court.js';
-
-// One place to point every "Get the game" button at the real Meta Store page.
-const STORE_URL = 'https://www.meta.com/experiences/';
+// One place to point every "Get the game" button at the Meta Store page.
+const STORE_URL = 'https://www.meta.com/en-gb/experiences/courtwork-vr/1432852949919646/';
 
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const root = document.documentElement;
 
 document.querySelectorAll('[data-store]').forEach((a) => { a.href = STORE_URL; });
 
@@ -28,16 +25,10 @@ document.querySelectorAll('a[data-scroll]').forEach((a) => {
   });
 });
 
-// ── Nav + court dimming ─────────────────────────────────────
+// ── Nav state ───────────────────────────────────────────────
 const nav = document.getElementById('nav');
-const shade = document.getElementById('shade');
-function onScroll() {
-  const y = window.scrollY;
-  nav.classList.toggle('scrolled', y > 32);
-  shade.style.setProperty('--dim', Math.min(1, y / (innerHeight * 0.7)).toFixed(3));
-}
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 32);
 addEventListener('scroll', onScroll, { passive: true });
-addEventListener('resize', onScroll);
 onScroll();
 
 // ── Reveal on scroll ────────────────────────────────────────
@@ -50,8 +41,3 @@ if ('IntersectionObserver' in window && !reduceMotion) {
 } else {
   items.forEach((el) => el.classList.add('in'));
 }
-
-// ── Court backdrop ──────────────────────────────────────────
-const court = initCourt({ canvas: document.getElementById('court') });
-requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('ready')));
-if (!court) root.classList.add('ready', 'no-webgl');

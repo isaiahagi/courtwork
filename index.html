@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Courtwork VR — Basketball in virtual reality</title>
   <meta name="description" content="Courtwork VR is a comic-style basketball game for Meta Quest. Realistic dribbling and shooting, play with friends, free to play.">
-  <meta name="theme-color" content="#0b0a10">
+  <meta name="theme-color" content="#000000">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Courtwork VR — Basketball in virtual reality">
@@ -19,55 +19,49 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="vendor/lenis.css">
   <link rel="stylesheet" href="css/style.css">
-
-  <script type="importmap">
-    { "imports": { "three": "./vendor/three.module.min.js" } }
-  </script>
 </head>
 <body>
-  <canvas id="court" aria-hidden="true"></canvas>
-  <div class="shade" id="shade" aria-hidden="true"></div>
-
   <header class="nav" id="nav">
     <a class="brand" href="#top" data-scroll aria-label="Courtwork VR, back to top">
-      <img src="assets/logo-512.webp" width="38" height="38" alt="">
-      <span>Courtwork <b>VR</b></span>
+      <img src="assets/logo-512.webp" width="34" height="34" alt="">
+      <span>Courtwork VR</span>
     </a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#about" data-scroll>About</a>
+      <a href="#team" data-scroll>Team</a>
       <a href="#play" data-scroll>Play</a>
     </nav>
-    <a class="btn btn-ink btn-sm" href="https://www.meta.com/experiences/" data-store target="_blank" rel="noopener">Get the game</a>
+    <a class="btn btn-ink btn-sm" href="https://www.meta.com/en-gb/experiences/courtwork-vr/1432852949919646/" data-store target="_blank" rel="noopener">Get the game</a>
   </header>
 
   <main>
     <section class="sec hero" id="top">
-      <div class="wrap">
+      <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow" data-reveal>Basketball VR &nbsp;/&nbsp; Meta Quest</p>
-          <h1 class="title" data-reveal style="--d:.06s">Courtwork <span>VR</span></h1>
+          <p class="eyebrow" data-reveal>Basketball VR for Meta Quest</p>
+          <h1 class="title" data-reveal style="--d:.06s">Courtwork VR</h1>
           <p class="lead" data-reveal style="--d:.12s">
             Comic-book basketball with real dribbling and real shooting. Pick up a ball, find your friends, and play. It’s free.
           </p>
           <div class="actions" data-reveal style="--d:.18s">
-            <a class="btn btn-indigo" href="https://www.meta.com/experiences/" data-store target="_blank" rel="noopener">
+            <a class="btn btn-indigo" href="https://www.meta.com/en-gb/experiences/courtwork-vr/1432852949919646/" data-store target="_blank" rel="noopener">
               <span>Get on Meta Quest</span>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a class="btn btn-light" href="#about" data-scroll>Learn more</a>
           </div>
         </div>
+        <img class="hero-logo" src="assets/logo.webp" width="1024" height="1024" alt="Courtwork VR logo" data-reveal style="--d:.14s">
       </div>
-      <a class="cue" href="#about" data-scroll aria-label="Scroll to about"><span></span></a>
     </section>
 
     <section class="sec about" id="about">
       <div class="wrap">
-        <header class="about-head">
+        <header>
           <p class="eyebrow" data-reveal>About</p>
           <h2 class="h2" data-reveal style="--d:.05s">About Courtwork VR</h2>
         </header>
@@ -80,7 +74,7 @@
           </li>
           <li data-reveal style="--d:.12s">
             <span class="num">02</span>
-            <h3>Realistic Dribbling &amp; Shooting</h3>
+            <h3>Realistic Dribbling and Shooting</h3>
             <p>The ball follows your hands. Real bounce, real spin and a real release, so your form decides the shot.</p>
           </li>
           <li data-reveal style="--d:.19s">
@@ -97,15 +91,63 @@
       </div>
     </section>
 
+    <section class="sec team" id="team">
+      <div class="wrap">
+        <header>
+          <p class="eyebrow" data-reveal>Team</p>
+          <h2 class="h2" data-reveal style="--d:.05s">The people behind Courtwork VR</h2>
+        </header>
+
+        <h3 class="group" data-reveal>Founders</h3>
+        <ul class="people founders">
+          <li class="person" data-reveal style="--d:.04s">
+            <img src="https://cdn.discordapp.com/avatars/1313630076809510975/b1d3ae55bcd6b875c0f6b39dbd466e20.webp?size=256" width="72" height="72" alt="" loading="lazy" referrerpolicy="no-referrer">
+            <h4>Isaiah Boyd</h4>
+            <p class="role">Founder and Developer<br><span>3D and FX Artist</span></p>
+            <p class="bio">I do things, sometimes.</p>
+            <a class="more" href="https://isaiahboyd.xyz" target="_blank" rel="noopener">About Isaiah
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </li>
+          <li class="person" data-reveal style="--d:.1s">
+            <img src="https://cdn.discordapp.com/avatars/1448524954558795838/f0bceeb11c59f12a82862e1f0fc3ed44.webp?size=256" width="72" height="72" alt="" loading="lazy" referrerpolicy="no-referrer">
+            <h4>Kam</h4>
+            <p class="role">Founder and Head Developer<br><span>Building and Programming</span></p>
+            <p class="bio">Founder of Courtwork VR.</p>
+          </li>
+          <li class="person" data-reveal style="--d:.16s">
+            <img src="https://cdn.discordapp.com/avatars/1224778031113961595/0a4ae9294f869d2d3961059e7f51e68b.webp?size=256" width="72" height="72" alt="" loading="lazy" referrerpolicy="no-referrer">
+            <h4>realkqi</h4>
+            <p class="role">Founder and Manager</p>
+            <p class="bio">I’m really cool and I love my supporters.</p>
+          </li>
+        </ul>
+
+        <h3 class="group" data-reveal>Community</h3>
+        <ul class="people community">
+          <li class="person" data-reveal style="--d:.04s">
+            <img src="https://cdn.discordapp.com/avatars/1213316994108100708/a_60923ea8422502d444aba95a0cf0ace9.webp?size=256&animated=true" width="72" height="72" alt="" loading="lazy" referrerpolicy="no-referrer">
+            <h4>future</h4>
+            <p class="role">Community Manager / Community Lead</p>
+          </li>
+          <li class="person" data-reveal style="--d:.1s">
+            <img src="https://cdn.discordapp.com/guilds/1564835010861727864/users/1323058118606717002/avatars/7d16bdd2cd4f39d017b5f3e8131832d5.webp?size=256" width="72" height="72" alt="" loading="lazy" referrerpolicy="no-referrer">
+            <h4>Pranny</h4>
+            <p class="role">Community Manager / Community Lead</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
     <section class="sec cta" id="play">
       <div class="wrap">
         <div class="cta-box" data-reveal>
           <div>
-            <h2 class="h2">Step on the court.</h2>
+            <h2 class="h2">Step on the court</h2>
             <p class="lead">Courtwork VR is out now on the Meta Store, and it’s free.</p>
           </div>
           <div class="actions">
-            <a class="btn btn-indigo" href="https://www.meta.com/experiences/" data-store target="_blank" rel="noopener">
+            <a class="btn btn-indigo" href="https://www.meta.com/en-gb/experiences/courtwork-vr/1432852949919646/" data-store target="_blank" rel="noopener">
               <span>Get on Meta Quest</span>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
