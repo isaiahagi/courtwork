@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Courtwork VR — Basketball in virtual reality</title>
+  <meta name="description" content="Courtwork VR is a comic-style basketball game for Meta Quest. Realistic dribbling and shooting, play with friends, free to play.">
+  <meta name="theme-color" content="#0b0a10">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Courtwork VR — Basketball in virtual reality">
+  <meta property="og:description" content="Realistic dribbling and shooting, comic-book style, with friends. Free to play on Meta Quest.">
+  <meta property="og:image" content="https://isaiahagi.github.io/courtwork/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="court" aria-hidden="true"></canvas>
+  <div class="shade" id="shade" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" data-scroll aria-label="Courtwork VR, back to top">
+      <img src="assets/logo-512.webp" width="38" height="38" alt="">
+      <span>Courtwork <b>VR</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about" data-scroll>About</a>
+      <a href="#play" data-scroll>Play</a>
+    </nav>
+    <a class="btn btn-ink btn-sm" href="https://www.meta.com/experiences/" data-store target="_blank" rel="noopener">Get the game</a>
+  </header>
+
+  <main>
+    <section class="sec hero" id="top">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>Basketball VR &nbsp;/&nbsp; Meta Quest</p>
+          <h1 class="title" data-reveal style="--d:.06s">Courtwork <span>VR</span></h1>
+          <p class="lead" data-reveal style="--d:.12s">
+            Comic-book basketball with real dribbling and real shooting. Pick up a ball, find your friends, and play. It’s free.
+          </p>
+          <div class="actions" data-reveal style="--d:.18s">
+            <a class="btn btn-indigo" href="https://www.meta.com/experiences/" data-store target="_blank" rel="noopener">
+              <span>Get on Meta Quest</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-light" href="#about" data-scroll>Learn more</a>
+          </div>
+        </div>
+      </div>
+      <a class="cue" href="#about" data-scroll aria-label="Scroll to about"><span></span></a>
+    </section>
+
+    <section class="sec about" id="about">
+      <div class="wrap">
+        <header class="about-head">
+          <p class="eyebrow" data-reveal>About</p>
+          <h2 class="h2" data-reveal style="--d:.05s">About Courtwork VR</h2>
+        </header>
+
+        <ul class="features">
+          <li data-reveal style="--d:.05s">
+            <span class="num">01</span>
+            <h3>Comic Book Style</h3>
+            <p>Bold ink lines and punchy color give every court, ball and player the look of a page in motion.</p>
+          </li>
+          <li data-reveal style="--d:.12s">
+            <span class="num">02</span>
+            <h3>Realistic Dribbling &amp; Shooting</h3>
+            <p>The ball follows your hands. Real bounce, real spin and a real release, so your form decides the shot.</p>
+          </li>
+          <li data-reveal style="--d:.19s">
+            <span class="num">03</span>
+            <h3>Fun with Friends</h3>
+            <p>Jump in with your crew and play together. Pickup games, shootarounds and bragging rights.</p>
+          </li>
+          <li data-reveal style="--d:.26s">
+            <span class="num">04</span>
+            <h3>Free to Play</h3>
+            <p>Download it from the Meta Store and start hooping right away. It costs nothing to play.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec cta" id="play">
+      <div class="wrap">
+        <div class="cta-box" data-reveal>
+          <div>
+            <h2 class="h2">Step on the court.</h2>
+            <p class="lead">Courtwork VR is out now on the Meta Store, and it’s free.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-indigo" href="https://www.meta.com/experiences/" data-store target="_blank" rel="noopener">
+              <span>Get on Meta Quest</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <footer class="foot">
+        <span>© 2026 Courtwork VR</span>
+        <a href="#top" data-scroll>Back to top</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="vendor/lenis.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
