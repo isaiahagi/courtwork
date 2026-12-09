@@ -1,5 +1,7 @@
 // Courtwork VR — page behaviour: buttery smooth scroll, nav state, reveals, parallax.
 
+import './hunt.js';
+
 // One place to point every "Get the game" button at the Meta Store page.
 const STORE_URL = 'https://www.meta.com/en-gb/experiences/courtwork-vr/1432852949919646/';
 
